@@ -8,7 +8,7 @@ import { ContactProvider } from '@/context/ContactContext';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Contact Manager',
+  title: 'Gestión de Contactos',
   description: 'Sistema de gestión de contactos',
 };
 
